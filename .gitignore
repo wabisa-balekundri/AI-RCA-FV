@@ -1,0 +1,48 @@
+# Python
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Runtime data, logs, databases, checkpoints
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.sincedb*
+parsed_logs.json
+load_logs_checkpoint.json
+application.log
+
+# Dependencies, model weights and build output
+node_modules/
+**/node_modules/
+models/
+**/models/
+.cache/
+dist/
+build/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
